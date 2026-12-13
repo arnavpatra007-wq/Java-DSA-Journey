@@ -7,6 +7,7 @@ My Java solutions to DSA problems from NeetCode 150 and LeetCode, with approache
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/arnavpatra007-wq/Java-DSA-Journey/tree/master/0001-two-sum) |
+| [0042-trapping-rain-water](https://github.com/arnavpatra007-wq/Java-DSA-Journey/tree/master/0042-trapping-rain-water) |
 | [0217-contains-duplicate](https://github.com/arnavpatra007-wq/Java-DSA-Journey/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
@@ -17,4 +18,20 @@ My Java solutions to DSA problems from NeetCode 150 and LeetCode, with approache
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/arnavpatra007-wq/Java-DSA-Journey/tree/master/0217-contains-duplicate) |
+## Two Pointers
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/arnavpatra007-wq/Java-DSA-Journey/tree/master/0042-trapping-rain-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/arnavpatra007-wq/Java-DSA-Journey/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/arnavpatra007-wq/Java-DSA-Journey/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/arnavpatra007-wq/Java-DSA-Journey/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
